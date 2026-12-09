@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img" aria-labelledby="title desc">
+  <title id="title">Test Your CPS</title>
+  <desc id="desc">A large green button. Click anywhere to open the live CPS tester.</desc>
+  <defs>
+    <linearGradient id="green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="890" height="140" rx="28" fill="#020617" stroke="#000000" stroke-width="10"/>
+  <rect x="16" y="16" width="868" height="118" rx="21" fill="url(#green)" stroke="#064e3b" stroke-width="4"/>
+  <text x="450" y="75" text-anchor="middle" dominant-baseline="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="800" letter-spacing="1">TEST YOUR CPS</text>
+  <text x="450" y="112" text-anchor="middle" fill="#ecfdf5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="600">CLICK ANYWHERE TO PLAY • FREE • NO ADS</text>
+</svg>
